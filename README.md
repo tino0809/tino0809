@@ -1,47 +1,41 @@
-# Hi, I'm Faustino Cedeño 👋
+# Faustino Cedeño Berroa
 
-**Software Engineering Student** · Dominican Republic 🇩🇴  
-Python developer | CS50P Certified | Building things that solve real problems
+**Cybersecurity & SOC Analyst in Training** | Network Security | Python
 
----
+Dominican Republic · Computer Systems Engineering student at UTEL
 
-## 🛠️ Tech Stack
+I build and document hands-on projects in network monitoring, security automation and IT infrastructure. My current focus is defensive security, alert investigation and practical SOC workflows.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+## Featured project
 
----
+### [Network Auditor](https://github.com/tino0809/network-auditor)
 
-## 🎓 Certification
+A Python and Flask network monitoring dashboard for authorized lab environments. It combines device inventory, DNS and traffic visibility, basic detection heuristics, audit logging and report exports.
 
-[![CS50P](https://img.shields.io/badge/Harvard-CS50P%20Certified-crimson?style=for-the-badge&logo=harvard)](https://cs50.harvard.edu/certificates/ac0b1241-52e0-47b2-8094-57f11486c01b)
+- Containerized deployment with Docker Compose.
+- Automated tests and GitHub Actions workflow.
+- Documentation covers scope, limitations and safe use.
 
----
+## Technical skills
 
-## 📂 Featured Projects
+| Area | Tools and practices |
+| --- | --- |
+| Network security | FortiGate, Cisco Catalyst, VLANs, NAT, VPN |
+| Monitoring and analysis | Splunk, Wireshark, log analysis |
+| Infrastructure | Proxmox VE, Linux, Windows, network troubleshooting |
+| Development | Python, SQL, Git, GitHub, REST APIs |
 
-### 🐍 [CS50P Problem Sets](https://github.com/tino0809/cs50p-solutions)
-Complete collection of 25+ Python problem sets from Harvard's CS50P — OOP, File I/O, Regex, APIs, Pytest and more.
+## Education and training
 
----
+- Computer Systems Engineering, UTEL University — in progress.
+- [CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/certificates/ac0b1241-52e0-47b2-8094-57f11486c01b) — Harvard University.
+- Cybersecurity diploma — Caribe Digital Services.
 
-## 📊 GitHub Stats
+## Professional links
 
-![Faustino's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tino0809&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tino0809&layout=compact&theme=dark&hide_border=true)
+- [Professional portfolio](https://fc-digital-works.vercel.app/)
+- [GitHub Pages portfolio](https://tino0809.github.io/)
 
----
+## En español
 
-## 🌱 Currently Learning
-
-- Web development with **Flask**
-- REST APIs and backend development
-- SQL and database design
-
----
-
-## 📫 Contact
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-tino0809.github.io-7c6af7?style=for-the-badge)](https://tino0809.github.io)
+Estudiante de Ingeniería en Sistemas Computacionales enfocado en ciberseguridad defensiva, monitoreo de redes y automatización con Python. Busco oportunidades junior en SOC, redes y soporte de TI.
